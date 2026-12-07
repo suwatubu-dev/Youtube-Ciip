@@ -1,1 +1,7 @@
-
+fastapi
+uvicorn[standard]
+httpx
+edge-tts>=6.1.12
+gTTS>=2.5.1
+Pillow
+pydantic
